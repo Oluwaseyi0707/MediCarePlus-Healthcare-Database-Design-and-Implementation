@@ -1,0 +1,1 @@
+CHECK ([amount] > 0)
